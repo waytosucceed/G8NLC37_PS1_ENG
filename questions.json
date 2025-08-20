@@ -1,0 +1,82 @@
+{
+  "heading": "Subject Verb Agreement-II",
+  "topics": [
+    {
+      "heading": "Subject Verb Agreement-II",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Choose the correct option to complete the sentence:<br><b>Three hours of uninterrupted reading ___ enough to finish the entire novel and ___ my understanding of the theme.</b>",
+    "options": ["are; deepen", "was; deepens", "is; deepened", "is; deepens"],
+    "answer": 3
+  },
+  {
+    "questionNo": 2,
+    "question": "Fill in the blank with the correct option:<br><b>The majority of people ___ dismissed due to the recession.</b>",
+    "options": ["were", "was", "are", "have"],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": "Which of the following sentences is correct?",
+    "options": [
+      "Mathematics are an important subject for engineers.",
+      "The trousers in the drawer was ironed neatly.",
+      "The furniture in the room has been arranged aesthetically.",
+      "Walking five kilometres were enough to exhaust them."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "Fill in the blank with the correct verb:<br><b>The scissors in the art supply cupboard ___ labelled for shared use only.</b>",
+    "options": ["is", "are", "was", "has been"],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Fill in the blanks using the correct options:<br><b>While the minority of citizens ___ hesitant at first, the committee ___ forward with the reform plan.</b>",
+    "options": ["was; move", "were; moves", "were; moved", "is; has moved"],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Fill in the blank with the correct option:<br><b>Neither the hours nor the distance ___ enough to deter the hikers from reaching the summit before dawn.</b>",
+    "options": ["were", "are", "is", "have been"],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the correct option to complete the sentence:<br><b>The contents of the abandoned suitcase ___ suspicious, and the investigators ___ immediately alerted.</b>",
+    "options": ["looks; is", "look; was", "look; were", "looks; were"],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of the following sentences is incorrect?",
+    "options": [
+      "We walk a hundred metres daily.",
+      "Twenty dollars was found in the back pocket of his jeans.",
+      "The pants on the floor are clean and folded.",
+      "The news from the frontline were disturbing."
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Fill in the blank with the correct option:<br><b>All the equipment for the expedition ___ packed carefully, but none of the maps ___ accurate.</b>",
+    "options": ["were; is", "is; are", "are; are", "is; is"],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": "Fill in the blanks using the correct options:<br><b>The majority of players ___ preparing for the finals, and each player ___ their own schedule to follow.</b>",
+    "options": ["are; have", "is; has", "is; have", "are; has"],
+    "answer": 3
+  }
+]
+
+
+    }
+  ]
+}
